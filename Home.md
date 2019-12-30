@@ -1,4 +1,4 @@
-# Welcome to the Ex1---OOP wiki!
+# Welcome to the OOP---Ex2 wiki!
 This project represent four different objects that are connected to each other : DGraph, Node(Vertex), Edge and Graph_Algo.
 On this wiki we will explain every method that we crate for each object.
 ## Objects:
