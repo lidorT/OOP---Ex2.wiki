@@ -25,13 +25,9 @@ On this wiki we will explain every method that we crate for each object.
 
 ## Sources:
 
-### [Wikipedia Monomial](https://en.wikipedia.org/wiki/Monomial)
+### [Wikipedia Strongly connected component](https://en.wikipedia.org/wiki/Strongly_connected_component)
 
-### [Wikipedia Polynomial](https://en.wikipedia.org/wiki/Polynomial)
-
-### [TrapezoidalRule](https://introcs.cs.princeton.edu/java/93integration/TrapezoidalRule.java.html)
-
-### [HugoKawamata github](https://gist.github.com/HugoKawamata/d4ef0a2848432c232292)
+### [Wikipedia DFS-based linear-time algorithms](https://en.wikipedia.org/wiki/Strongly_connected_component#Algorithms)
 
 ### [Introduction to Programming in Java.- stdDraw chapter](https://introcs.cs.princeton.edu/java/15inout/javadoc/StdDraw.html)
 
