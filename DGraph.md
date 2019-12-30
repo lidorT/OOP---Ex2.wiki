@@ -29,5 +29,11 @@ The class has one kind of constructor:
 
 **node_data removeNode(int key)-** removing the given Node fro the graph, also disconnect all his edges and the edges that he is them's destination , also update NodeSize.
 
+**edge_data removeEdge(int src, int dest)-** removing the edge between the two given nodes.
 
-**Each of the above has also a set functions that gets as an input int / double / string / Point3D (fit respectively) the set the edge values.**
+**int nodeSize()-** returns the number of Nodes in the graph.
+
+**int edgeSize()-** returns the number of edges in the graph.
+
+**int getMC()-** returns the MC number of the graph.
+
