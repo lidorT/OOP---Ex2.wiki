@@ -4,28 +4,30 @@
 #### * © authors: Zohar and Lidor.
 
 Each Node has some self fields:
-* Point3D location -  represents the location of the Node (Point3D holds x,y,z values).
-* int key- represents the key of the Node (will be used on the HashMap). 
-* int tag - simply int that works the same as boolean but has 3 options (0-White,1-Grey,2-Black) it will be used on the algorithms class.
-* double weight - represents the "time" it takes to get to this Node withing a specific thrill (will be explained on Graph_Algo)
-* String info - simply string to hold data, also used on algorithm class.
+* Each DGraph has a HashMap field of Nodes wich there the key set as the Node Key and the values are the node_data, each DGraph also has another HashMap field which there each key is a node_data and its values are HashMaps of edge_data.
+* int nodeSize- represents the number of Nodes inside this Dgraph. 
+* int edgeSize- represents the number of Edges inside this Dgraph. 
+* int MC- represents the version of the graph (each time you change a value in the graph MC is increased by 1).
 
-The class has two kind of constructors:
+The class has one kind of constructor:
 
-**1. Default one -public Node() -** sets all values to zeros and null.
-
-**2. Specific one - Node(int key,double weight, Point3D point)-** sets the input values as the edge values.
+**1. Default one -public DGraph() -** sets all values to zeros and null.
 
 #### Other functions:
 
-**getKey()-** return an int that represents this Node key.
+**node_data getNode(int key)-** return the node with the input key with the use of the HashMap withing O(1) running time complexity.
 
-**getLocation()-** return a Point3D that represents this Node location.
+**edge_data getEdge(int src, int dest)-** return an Edge that has the inputs source and destination values inside the graph.
 
-**getTag()-** return an int that represents this edge Tag.
+**void addNode(node_data n)-** adds the Node n to the Graph , we first checks if its not exist in the graph already and if so we add it to the graph while we updating MC and NodeSize fields.
 
-**getWeight()-** return a double that represents this Node weight(time to travel).
+**void connect(int src, int dest, double w)-** this method checks if the given source node is exist in  the graph and if so it creates a temp node that will represent dest inut and creating an edge between the two of them.
 
-**getInfo()-** return a string that represents this Node info (will be used at algorithm class).
+**Collection<node_data> getV()-** return a collection of Nodes that contains all nodes inside the graph we do so simply with the .values java's command on the hashmap.
+
+**Collection<edge_data> getE(int node_id)-** return a collection of the input node Edge's.
+
+**node_data removeNode(int key)-** removing the given Node fro the graph, also disconnect all his edges and the edges that he is them's destination , also update NodeSize.
+
 
 **Each of the above has also a set functions that gets as an input int / double / string / Point3D (fit respectively) the set the edge values.**
