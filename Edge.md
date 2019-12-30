@@ -28,4 +28,4 @@ The class has two kind of constructors:
 
 **getInfo()-** return a string that represents this edge info (will be used at algorithm class).
 
-**Each of the above has also a set functions that gets as an input int / double / string (fit respectively) the set the edge values.
+**Each of the above has also a set functions that gets as an input int / double / string (fit respectively) the set the edge values.**
