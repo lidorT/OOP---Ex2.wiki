@@ -18,6 +18,8 @@ On this wiki we will explain every method that we crate for each object.
 ### [5. stdDraw](https://github.com/lidorT/OOP---Ex2/wiki/stdDraw)
 ### [6. Point3D](https://github.com/lidorT/OOP---Ex2/wiki/Point3D)
 ### [7. Range](https://github.com/lidorT/OOP---Ex2/wiki/Range)
+### [8. Window](https://github.com/lidorT/OOP---Ex2/wiki/Window)
+
 
 ## Other Classes:
 ### [1. stdGui](https://github.com/lidorT/Ex1---OOP/wiki/Range)
